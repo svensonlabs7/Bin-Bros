@@ -20,4 +20,5 @@ Rebuild with `collab.py index build <dir>` (the keeper, on each merge). Check wi
 | `rules/README.md` | 132 | 193ff0749167 | Project rules |  |
 | `tasks/BOARD.md` | 323 | 52c40da805a4 | Task board | Tasks; Teams |
 | `tasks/BATCH/README.md` | 118 | 1759a0234270 | Batches |  |
+| `teams/56mgtkcs.md` | 2597 | 580f1342ac98 | 56mgtkcs | Usage; Status; Bots available to the collab network; Setup cards |
 | `teams/samsonschirmer-945bbm.md` | 2910 | 6189da16ac28 | samsonschirmer-945bbm | Usage; Status; Bots available to the collab network; Setup cards |
